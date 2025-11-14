@@ -1,0 +1,184 @@
+#menu {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.explore-menu-h2 {
+    margin: 12px 0px;
+}
+
+.explore-menu-para {
+    margin-bottom: 15px;
+}
+
+.explore-menu-div {
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    gap: 20px;
+    overflow-x: scroll;
+}
+
+.explore-menu-para {
+    width: 60%;
+}
+
+.explore-menu-div::-webkit-scrollbar {
+    display: none;
+}
+
+.explore-menu-content-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.explore-menu-content-container span {
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+}
+
+.explore-menu-content-container span img {
+    height: inherit;
+    object-fit: cover;
+    border-radius: 50%;
+    width: 100%;
+}
+
+@media (min-width : 290px) and (max-width:510px) {
+    .explore-menu-h2 {
+        margin: 20px 6px 10px 6px;
+    }
+
+    .explore-menu-para {
+        margin-left: 6px;
+        width: 98%;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .explore-menu-container{
+    width: 100%;
+    margin: 20px 0px 40px 0px;
+    padding: 10px;
+}
+
+.explore-menu-container h2{
+    padding: 10px 0px;
+}
+
+.explore-menu-para{
+    width: 60%;
+    margin-bottom: 20px;
+}
+
+.explore-menu-content-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.explore-menu-div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    gap: 20px;
+    overflow-x: scroll;
+}
+
+.explore-menu-div::-webkit-scrollbar{
+    display: none;
+}
+
+.explore-menu-span{
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.explore-menu-span img{
+    border-radius: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.explore-menu-catagory{
+    width: 100%;
+    margin-top: 15px;
+    font-size: 1.1rem;
+}
+
+.horizantalLine{
+    display: block;
+    margin:auto;
+    width: 100%;
+}
+
+.activeclass{
+    border: 4px solid orange;
+    border-radius: 50%;
+} */

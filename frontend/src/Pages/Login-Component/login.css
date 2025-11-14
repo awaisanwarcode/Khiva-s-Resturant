@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Outfit:wght@100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+.darkDiv {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.login-form {
+    margin-top: 20px;
+    width: 300px;
+    background-color: white;
+    padding: 20px 10px 10px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 5px;
+    font-family: Outfit;
+}
+
+.formName {
+    padding-left: 4px;
+    margin-bottom: 10px;
+    text-decoration: underline;
+}
+
+.cross {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 3px;
+    right: 3px;
+    font-size: 1.2rem;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.inputDives {
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    margin: 10px 0px;
+}
+
+.check-box-Div {
+    align-items: flex-start;
+    flex-direction: row;
+    margin: 10px 0px;
+}
+
+.check-box-Div p {
+    font-size: 0.8rem;
+    padding-left: 5px;
+}
+
+.inputDives label {
+    width: 100%;
+    text-align: start;
+    margin-bottom: 7px;
+    font-size: 1rem;
+}
+
+.inputDives input {
+    font-size: 1rem;
+    padding: 10px 10px;
+    width: 98%;
+    font-family: 'Outfit';
+    border: none;
+    outline: none;
+    border-radius: 3px;
+    box-shadow: 0px 0px 10px skyblue;
+}
+
+.inputDives button {
+    margin-top: 10px;
+    padding: 4px 12px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    outline: none;
+}
+
+.inputDives .checkBox-input {
+    margin-top: 2px;
+    width: auto;
+    display: inline;
+    box-shadow: none;
+    cursor: pointer;
+}
+
+.page-change-para {
+    font-size: 0.9rem;
+    padding: 0;
+    margin: 0;
+}
+
+.page-change-para span {
+    color: blue;
+    cursor: pointer;
+}

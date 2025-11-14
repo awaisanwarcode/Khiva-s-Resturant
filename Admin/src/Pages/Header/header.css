@@ -1,0 +1,52 @@
+.navBartop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin: 0px 30px;
+}
+
+.logo-container {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    color: brown;
+    flex-direction: column;
+}
+
+.logo-container h2{
+    font-size: 2.5rem;
+}
+
+.logo-container a {
+    outline: none;
+}
+
+.adminPic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.6rem;
+    padding-bottom: 4px;
+    background-color: rgba(0, 0, 0, 0.128);
+    cursor: pointer;
+}
+
+.picSelected {
+    cursor: pointer;
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    background-color: transparent;
+}
+
+@media (min-width : 290px) and (max-width:535px) {
+    .navBartop {
+        margin: 0px;
+    }
+}

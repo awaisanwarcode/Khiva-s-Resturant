@@ -1,0 +1,186 @@
+.cartSec {
+    padding: 10px;
+}
+
+.items-table {
+    width: 100%;
+    padding: 10px;
+    margin-top: 40px;
+    border-collapse: collapse;
+}
+
+tr {
+    border-bottom: 1.5px solid brown;
+}
+
+th,
+td {
+    padding: 10px 8px 3px 8px;
+}
+
+th {
+    border-top: none;
+    text-align: start;
+}
+
+td img {
+    width: 50px;
+    height: 34px;
+}
+
+.cartLargeDiv {
+    width: 100%;
+    margin-top: 90px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hidden {
+    display: none;
+}
+
+.cardSubtotal {
+    width: 350px;
+    margin-left: 20px;
+}
+
+.cardSubtotal h2 {
+    color: brown;
+    margin-left: 5px;
+    margin-bottom: 10px;
+}
+
+.cardSubtotal-dives {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+}
+
+.cardSubtotal-btn {
+    padding: 10px;
+    outline: none;
+    border-radius: 10px;
+    background-color: rgba(165, 42, 42, 0.832);
+    font-size: 1.1rem;
+    margin-top: 10px;
+    color: whitesmoke;
+    cursor: pointer;
+}
+
+.PromoCode-div {
+    width: 350px;
+    align-self: flex-start;
+    height: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px 0px 0px 0px;
+    margin-right: 20px;
+}
+
+.PromoCode-div span {
+    display: flex;
+    align-items: center;
+    height: 40px;
+    padding: 9px 0px;
+}
+
+.PromoCode-div button {
+    height: 31px;
+    font-size: 1.1rem;
+    padding: 3px 12px;
+    border: 2px solid brown;
+    border-left: none;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+    background-color: brown;
+    color: white;
+}
+
+.PromoCode-div input {
+    padding: 4px 8px;
+    font-size: 1.1rem;
+    height: 31px;
+    border: none;
+    outline: none;
+    width: 250px;
+    border: 1px solid black;
+    border-right: none;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+    /* box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.224); */
+}
+
+.no-item-selected {
+    margin-top: 10px;
+    padding-left: 8px;
+    width: 80%;
+    border: none;
+}
+
+.no-item-selected a {
+    cursor: pointer;
+    color: blue;
+}
+
+.action {
+    text-align: center;
+    padding-left: 10px;
+}
+
+.tableCounter {
+    position: static;
+    display: flex;
+    width: 100%;
+    padding: 4px 5px;
+    justify-content: space-evenly;
+    border-radius: 20px;
+    align-items: center;
+}
+
+.tableBtn {
+    border-radius: 2px;
+}
+
+
+@media (min-width : 535px) and (max-width:890px) {
+    .cartLargeDiv {
+        flex-direction: column;
+        gap: 80px;
+        align-items: flex-start;
+    }
+}
+
+@media (min-width : 290px) and (max-width:535px) {
+    .cartLargeDiv {
+        flex-direction: column;
+        gap: 80px;
+    }
+
+    th {
+        font-size: 0.9rem;
+    }
+
+    td {
+        font-size: 0.8rem;
+    }
+
+    .action {
+        padding: 10px 3px 10px 10px;
+    }
+
+    .tableCounter {
+        padding: 0px;
+    }
+
+    .tableBtn {
+        font-size: 0.9rem;
+        padding: 2px;
+        height: 15px;
+        width: 15px;
+    }
+}

@@ -1,0 +1,111 @@
+.myOrders {
+    margin: 20px 0px 10px 20px;
+    padding: 0;
+    font-family: Outfit;
+}
+
+.myOrdersfirstDiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 13px 0px 0px;
+}
+
+.note{
+    text-align: center;
+    margin: 40px;
+    color: red;
+}
+
+.ordersheadContainer {
+    font-family: Outfit;
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 50px;
+    margin-top: 20px;
+}
+
+.orderContainer {
+    min-width: 100%;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px;
+}
+
+.parselImg {
+    width: 35px;
+    font-size: 0.7rem;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ItemsPlusQuantity {
+    display: flex;
+    flex-wrap: wrap;
+    width: 270px;
+}
+
+.totalAmount {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.status {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.removeDiv {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    padding: 11px;
+    cursor: pointer;
+}
+
+.cancelDiv{
+    cursor: pointer;
+}
+
+.cancelDiv:hover{
+    border-bottom: 2px solid red;
+}
+
+.removeDiv:hover{
+    background-color: red;
+    color: aliceblue;
+}
+
+.trackBtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.trackBtn button {
+    padding: 6px 18px;
+    cursor: pointer;
+    background-color: rgba(55, 226, 43, 0.119);
+    border: 2px solid green;
+    color: forestgreen;
+    outline: none;
+    transition: 1s;
+    border-radius: 20px;
+}
+
+.trackBtn button:hover {
+    background-color: transparent;
+}

@@ -1,0 +1,116 @@
+#errorpageMain {
+    height: 100vh;
+    background-color: white;
+}
+
+#errorpageSection {
+    height: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#errorpageSection .ErrorImage {
+    width: 50%;
+    height: 65%;
+    padding: 7px;
+}
+
+.ErrorImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#errorpageSection #errorDesc {
+    padding: 10px 10px 10px 30px;
+}
+
+#errorDesc h1 {
+    font-size: 2.9rem;
+    margin: 10px 0px;
+}
+
+#errorDesc p {
+    margin-bottom: 20px;
+    font-size: 1.15rem;
+}
+
+#errorDesc #errorPageHomeTag {
+    outline: none;
+    padding: 2px 8px;
+    font-size: 1.6rem;
+    border: 2px solid blue;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+}
+
+#errorDesc #errorPageHomeTag:active {
+    background-color: white;
+    color: blue;
+}
+
+@media (min-width:290px) and (max-width : 800px) {
+    #errorpageSection {
+        flex-direction: column-reverse;
+        justify-content: center;
+        height: 100vh;
+        padding-bottom: 50px;
+    }
+
+    #errorpageSection img {
+        width: 98%;
+    }
+
+    #errorpageSection #errorDesc h1 {
+        font-size: 2.1rem;
+    }
+
+    #errorpageSection .ErrorImage {
+        height: 40%;
+    }
+
+    #errorDesc p {
+        font-size: 1.1rem;
+    }
+}
+
+@media (min-width:400px) and (max-width : 600px) {
+    #errorpageSection .ErrorImage {
+        width: 70%;
+    }
+
+    #errorpageSection #errorDesc h1 {
+        font-size: 1.8rem;
+    }
+
+    #errorDesc #errorPageHomeTag {
+        font-size: 1.36rem;
+    }
+}
+
+@media (min-width : 290px) and (max-width : 400px) {
+    #errorpageSection .ErrorImage {
+        width: 94%;
+    }
+
+    #errorpageSection .ErrorImage img {
+        width: 99% !important;
+    }
+
+    #errorpageSection #errorDesc h1 {
+        font-size: 1.5rem;
+    }
+
+    #errorDesc p {
+        font-size: 1rem;
+    }
+
+    #errorDesc #errorPageHomeTag {
+        float: inline-end;
+        margin-right: 120px;
+        margin-top: 20px;
+        font-size: 1.3rem;
+    }
+}

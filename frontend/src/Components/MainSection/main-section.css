@@ -1,0 +1,243 @@
+.cardSec {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.mainSec_H2 {
+    margin: 20px 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.card {
+    height: 330px;
+    width: 260px;
+    margin: 20px;
+    display: block;
+    box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.256);
+}
+
+.ItemName {
+    font-size: 1.1rem;
+}
+
+.ItemPrice {
+    color: orange;
+}
+
+.Img_Cont {
+    display: block;
+    height: 200px;
+    width: 260px;
+    object-fit: cover;
+}
+
+.Img_Cont img {
+    height: inherit;
+    width: inherit;
+}
+
+.Item_Details {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0px 10px 5px;
+    gap: 12px;
+}
+
+.ItemDesc {
+    padding-left: 4px;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.AddBtn {
+    position: relative;
+    bottom: 50px;
+    left: 215px;
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    color: snow;
+    font-size: 1.4rem;
+    background-color: #323232;
+    cursor: pointer;
+}
+
+.count {
+    position: relative;
+    bottom: 45px;
+    left: 165px;
+    display: flex;
+    width: 90px;
+    background-color: white;
+    padding: 4px 5px;
+    justify-content: space-between;
+    border-radius: 20px;
+    align-items: center;
+}
+
+.counterBtn {
+    padding: 4px;
+    border-radius: 50px;
+    width: 25px;
+    height: 25px;
+    border: none;
+    outline: none;
+    font-size: 1.4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.counterAdd {
+    background-color: rgba(0, 255, 0, 0.304);
+}
+
+.counterSub {
+    background-color: rgba(255, 0, 0, 0.326);
+}
+
+/* loaderContainer */
+
+.loaderCont {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* media querry */
+@media (min-width : 290px) and (max-width : 700px) {
+    .cardSec {
+        flex-direction: column;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .main-sec-head-container {
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; */
+/* gap: 10px; */
+/* } */
+
+/* .card {
+    margin: 30px 10px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.187);
+}
+
+.card:hover {
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.287);
+}
+
+.main-sec-img-container {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.main-sec-img-container img {
+    width: 100%;
+    height: 100%;
+}
+
+.item-details-div {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.item-name {
+    font-size: 1.23rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.item-price {
+    margin-top: 5px;
+    font-weight: 600;
+    font-size: 1.3rem;
+    color: orange;
+}
+
+.controllBtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    font-size: 1.3rem;
+    font-weight: 600;
+    border: none;
+    color: snow;
+    outline: none;
+    cursor: pointer;
+}
+
+.add {
+    background-color: rgba(26, 228, 26, 0.762);
+    left: 210px;
+    top: -49px;
+}
+
+.sub {
+    background-color: rgba(243, 43, 43, 0.854);
+    left: 10px;
+    top: -76px;
+}
+
+.countingDiv {
+    background-color: #000000;
+    border-radius: 15px;
+    top: -254px;
+    padding: 2px 8px;
+    position: relative;
+    border: 3px solid white;
+    right: -235px;
+    color: white;
+} */

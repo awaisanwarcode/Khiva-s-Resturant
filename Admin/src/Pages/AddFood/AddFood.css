@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Outfit:wght@100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Outfit;
+}
+
+.side-nav-page-sec {
+    width: 100%;
+    display: flex;
+    border-top: 2px solid black;
+}
+
+#imgLabel {
+    display: block;
+    height: 90px;
+    width: 110px;
+    box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.299);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+#imgLabel img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#imgLabel p {
+    font-size: 0.8rem;
+}
+
+#imgInp {
+    display: none;
+}
+
+.round {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.29);
+    color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    margin-bottom: 2px;
+    padding-bottom: 5px;
+}
+
+.form-div {
+    width: 70%;
+    padding-top: 60px;
+    padding-left: 30px;
+    border-left: 2px solid black;
+}
+
+.formComp {
+    width: 60%;
+    padding: 10px;
+    margin: 10px 0px;
+}
+
+.formComp p {
+    margin-bottom: 6px;
+}
+
+.shortInputs-div {
+    display: flex;
+    width: 60%;
+    padding: 10px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.shortInputs-div span {
+    width: 40%;
+}
+
+.shortInputs-div span input,
+select {
+    width: 100px;
+    padding: 4px;
+    outline: none;
+}
+
+.shortInputs-div select {
+    cursor: pointer;
+}
+
+.formComp textarea {
+    height: 101px;
+}
+
+.formComp .productInp,
+.formComp textarea {
+    padding: 6px;
+    width: 95%;
+    outline: none;
+}
+
+.formComp button {
+    width: 100px;
+    height: 30px;
+    background-color: black;
+    color: aliceblue;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.formComp button:hover {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+
+.formComp button:active {
+    background-color: black;
+    color: wheat;
+}
+
+form {
+    height: 100%;
+    width: 100%;
+}
+
+@media (min-width : 290px) and (max-width:535px) {
+    .form-div {
+        border-left: none;
+        width: 100%;
+        padding-right: 10px;
+    }
+
+    .formComp {
+        width: auto;
+    }
+
+    .formComp .productInp,
+    .formComp textarea {
+        width: 100%;
+    }
+}

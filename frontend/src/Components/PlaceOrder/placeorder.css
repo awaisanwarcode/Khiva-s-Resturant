@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Outfit:wght@100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+#orderPageSec {
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    font-family: Outfit;
+}
+
+.place-order-left-div {
+    padding: 10px 5px;
+}
+
+.place-order-left-div-h2 {
+    color: brown;
+}
+
+.place-order-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.shortInputs {
+    gap: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.place-order-form input {
+    padding: 3px 8px;
+    outline: none;
+    border: 1.5px solid #c61b1b9c;
+    font-size: 1.1rem;
+    font-family: Outfit;
+    margin: 10px 0px;
+}
+
+.place-order-subTotal-div {
+    margin-top: 10px;
+    width: 220px !important;
+}
+
+.place-order-page-btn {
+    width: 99%;
+    display: block;
+}
+
+.paymentDiv {
+    margin: 20px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.CODCont {
+    display: block;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid brown;
+    outline: none;
+    color: red;
+}
+
+
+@media (min-width : 535px) and (max-width:890px) {
+    #orderPageSec {
+        flex-direction: column;
+        gap: 80px;
+        align-items: center;
+    }
+
+    .place-order-subTotal-div {
+        min-width: 490px !important;
+    }
+}
+
+@media (min-width : 290px) and (max-width:535px) {
+    #orderPageSec {
+        flex-direction: column;
+        gap: 80px;
+    }
+
+    .place-order-left-div {
+        width: 100%;
+    }
+
+    .place-order-subTotal-div {
+        width: 98% !important;
+    }
+
+    .shortInputs input {
+        width: 50%;
+    }
+
+    .place-order-form input {
+        font-size: 1rem;
+    }
+}
