@@ -41,7 +41,6 @@ export const changeStatus = async (orderId, e) => {
     await axios.post(`${baseUrl}/order/status`, { orderId, status: e.target.value })
         .then((res) => {
             if (res.data.success) {
-                console.log(res.data);
             } else {
                 toast.error("Error");
             }
@@ -78,8 +77,5 @@ export const getAdminPic = async (setPicurl) => {
         .then((res) => {
             let url = res.data.url
             setPicurl(url);
-        })
-        .catch((err) => {
-            toast.error("Something went wrong");
         })
 }
